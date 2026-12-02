@@ -1,31 +1,30 @@
-
 <!-- ===================== HEADER ===================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0D1117,45:8C6745,75:D6A86C,100:E8D5B7&text=Hi%20%F0%9F%91%8B%20I'm%20Anuj%20Kumar&fontColor=FFFFFF&fontSize=45&fontAlignY=38&desc=Gen%20AI%20Engineer%20%7C%20Software%20Engineer%20%7C%20Open%20Source%20Contributor&descSize=17&descAlignY=60&descColor=FFFFFF&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080E20,25:00D9FF,55:0066FF,80:7047FF,100:FF00A8&height=220&section=header&text=Hi%20👋%20I'm%20Anuj%20Kumar&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Gen%20AI%20Engineer%20%7C%20Software%20Engineer%20%7C%20Open%20Source%20Contributor&descSize=16&descAlignY=55"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=D6A86C&center=true&vCenter=true&width=800&lines=Gen+AI+Engineer;Building+Real+World+AI+Applications;Exploring+LLMs+%26+RAG;Software+Engineer+%7C+Problem+Solver" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Gen+AI+Engineer;Building+Real+World+AI+Applications;Exploring+LLMs+%26+RAG;Software+Engineer+%7C+Problem+Solver" />
 
 <br/><br/>
 
 <a href="https://github.com/anuj22045">
-<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=D6A86C"/>
+  <img src="https://img.shields.io/badge/GITHUB-080E20?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/anuj-kumar-299781290">
-<img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=D6A86C"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-080E20?style=for-the-badge&logo=linkedin&logoColor=7047FF"/>
 </a>
 &nbsp;
 <a href="mailto:anuj9t9@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=D6A86C"/>
+  <img src="https://img.shields.io/badge/EMAIL-080E20?style=for-the-badge&logo=gmail&logoColor=FF00A8"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8C6745,50:D6A86C,100:E8D5B7"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D9FF,50:7047FF,100:FF00A8"/>
 
 </div>
 
@@ -39,7 +38,7 @@
 <tr>
 <td width="58%" valign="middle">
 
-```yaml
+<pre lang="yaml">
 name: Anuj Kumar
 education: MCA
 role: Gen AI Engineer | Software Engineer
@@ -61,7 +60,7 @@ interests:
   - Building Real-World AI Applications
   - Open Source Contribution
   - Exploring New Technologies
-```
+</pre>
 
 </td>
 
@@ -83,7 +82,7 @@ interests:
 <tr>
 <td align="center">
 
-⚡ <b>Fun fact:</b> From balance sheets to exploring the tech world—my journey started in commerce, but I switched paths after discovering where my real interest lies.
+⚡ <b>Fun fact:</b> From balance sheets to exploring the tech world — my journey started in commerce, but I switched paths after discovering where my real interest lies.
 
 </td>
 </tr>
@@ -145,22 +144,21 @@ interests:
 
 <br/>
 
-<img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-080E20?style=for-the-badge&logo=openai&logoColor=00D9FF"/>
 <br/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-080E20?style=for-the-badge&logo=chainlink&logoColor=7047FF"/>
 <br/>
-<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Gemini-080E20?style=for-the-badge&logo=googlegemini&logoColor=FF00A8"/>
 <br/>
-<img src="https://img.shields.io/badge/RAG-F4C542?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/RAG-080E20?style=for-the-badge&logoColor=00D9FF"/>
 <br/>
-<img src="https://img.shields.io/badge/LLM%20Evaluation-222222?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLM%20Evaluation-080E20?style=for-the-badge&logoColor=7047FF"/>
 
 </td>
 </tr>
 </table>
 
 ---
-
 
 <!-- ===================== GITHUB CONTRIBUTIONS ===================== -->
 
@@ -178,9 +176,8 @@ interests:
 
 <br/>
 
-<!-- ===================== END CONTRIBUTIONS ===================== -->
-
 ---
+
 <!-- ===================== CONNECT ===================== -->
 
 <h2 align="center">🤝 Connect With Me</h2>
@@ -188,15 +185,15 @@ interests:
 <div align="center">
 
 <a href="https://github.com/anuj22045">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F4C542"/>
+  <img src="https://img.shields.io/badge/GitHub-080E20?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 
 <a href="https://www.linkedin.com/in/anuj-kumar-299781290">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=F4C542"/>
+  <img src="https://img.shields.io/badge/LinkedIn-080E20?style=for-the-badge&logo=linkedin&logoColor=7047FF"/>
 </a>
 
 <a href="mailto:anuj9t9@gmail.com">
-<img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=F4C542"/>
+  <img src="https://img.shields.io/badge/Email-080E20?style=for-the-badge&logo=gmail&logoColor=FF00A8"/>
 </a>
 
 </div>
@@ -205,9 +202,8 @@ interests:
 
 <div align="center">
 
-<h3>💛 Building Today, Innovating Tomorrow.</h3>
+<h3>💙 Building Today, Innovating Tomorrow.</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:F4C542,100:0D1117&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080E20,25:00D9FF,55:0066FF,80:7047FF,100:FF00A8&height=120&section=footer"/>
 
 </div>
-```
